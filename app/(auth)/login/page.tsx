@@ -97,7 +97,7 @@ export default function LoginPage() {
 
       <div className="text-center">
         <Link href="/register" className="text-indigo-600 hover:text-indigo-500">
-          Don't have an account? Register here
+          Don&apos;t have an account? Register here
         </Link>
       </div>
     </form>

@@ -95,7 +95,7 @@ export default function EmployeeDashboard() {
       {/* Today's Status */}
       <div className="bg-white shadow sm:rounded-lg">
         <div className="px-4 py-5 sm:p-6">
-          <h3 className="text-lg leading-6 font-medium text-gray-900">Today's Status</h3>
+          <h3 className="text-lg leading-6 font-medium text-gray-900">Today&apos;s Status</h3>
           <div className="mt-5 border-t border-gray-200">
             <dl className="divide-y divide-gray-200">
               <div className="py-4 sm:py-5 sm:grid sm:grid-cols-3 sm:gap-4">
